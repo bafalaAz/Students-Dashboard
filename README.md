@@ -12,7 +12,7 @@ Requires only **Python 3.10+** (no `pip install` or `npm install` needed):
 python3 backend/server.py
 ```
 
-Open **[http://127.0.0.1:8765](http://127.0.0.1:8765)** in your browser.
+Once the server is running locally, open **`http://127.0.0.1:8787`** in your browser.
 
 ---
 
@@ -44,7 +44,7 @@ Click any **1-Click Demo Account** card on the Sign-In screen (or enter credenti
 ### Option B — Docker
 ```bash
 docker build -t lumina-lms .
-docker run -p 8765:8765 lumina-lms
+docker run -p 8787:8787 lumina-lms
 ```
 
 ---

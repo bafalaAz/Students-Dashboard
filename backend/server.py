@@ -1329,7 +1329,7 @@ class LuminaHandler(BaseHTTPRequestHandler):
             conn.close()
 
 
-def run_server(host: str = "0.0.0.0", port: int = 8765) -> None:
+def run_server(host: str = "0.0.0.0", port: int = 8787) -> None:
     init_db()
     server = ThreadingHTTPServer((host, port), LuminaHandler)
     print(f"Lumina LMS v2.5 running at http://{host}:{port} (local: http://127.0.0.1:{port})", flush=True)
@@ -1342,5 +1342,5 @@ def run_server(host: str = "0.0.0.0", port: int = 8765) -> None:
 
 if __name__ == "__main__":
     h = os.environ.get("HOST", "0.0.0.0")
-    p = int(os.environ.get("PORT", sys.argv[1] if len(sys.argv) > 1 else 8765))
+    p = int(os.environ.get("PORT", sys.argv[1] if len(sys.argv) > 1 else 8787))
     run_server(h, p)
