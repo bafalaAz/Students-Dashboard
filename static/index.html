@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="indigo" data-contrast="normal" data-dyslexia="false">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina — School Learning Hub</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- School Sign-In & Registration Screen (Shown when unauthenticated) -->
+  <div id="auth-root" class="auth-root hidden"></div>
+
+  <!-- Authenticated LMS Shell -->
+  <div id="app" class="app-shell hidden">
+    <!-- Collapsible Left Global Navigation Rail -->
+    <aside id="nav-rail" class="nav-rail" aria-label="Global Navigation"></aside>
+
+    <!-- Slide-out Drawer Overlay (Account, Courses, History, Help) -->
+    <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+    <aside id="slide-drawer" class="slide-drawer hidden" aria-label="Navigation Drawer"></aside>
+
+    <!-- Main Workspace Area -->
+    <div class="workspace-wrapper">
+      <header id="utility-bar" class="utility-bar"></header>
+      <main id="main-content" class="main-content" tabindex="-1"></main>
+    </div>
+
+    <!-- Floating Pulse / Pronto Course Chat Widget -->
+    <div id="chat-widget-root" class="chat-widget-root"></div>
+
+    <!-- Global Modal Host -->
+    <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+
+    <!-- Command Palette (Ctrl+K / Cmd+K) -->
+    <div id="cmd-root" class="cmd-root hidden" role="dialog" aria-modal="true" aria-label="Quick Jump Search"></div>
+  </div>
+
+  <!-- Toast Notifications (works on both Auth and App screens) -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
