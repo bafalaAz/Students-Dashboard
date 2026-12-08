@@ -72,14 +72,14 @@ function applyThemeAttributes() {
   const root = document.documentElement;
   if (!state) {
     root.setAttribute("data-theme", "light");
-    root.setAttribute("data-accent", "indigo");
+    root.setAttribute("data-accent", "heritage");
     root.setAttribute("data-contrast", "normal");
     root.setAttribute("data-dyslexia", "false");
     return;
   }
   const prefs = state.preferences;
   root.setAttribute("data-theme", prefs.theme_mode || "light");
-  root.setAttribute("data-accent", prefs.accent_theme || "indigo");
+  root.setAttribute("data-accent", prefs.accent_theme || "heritage");
   root.setAttribute("data-contrast", prefs.high_contrast ? "high" : "normal");
   root.setAttribute("data-dyslexia", prefs.dyslexia_font ? "true" : "false");
   const shell = document.getElementById("app");

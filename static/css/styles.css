@@ -4,51 +4,57 @@
    ========================================================================== */
 
 :root {
-  /* Core Surfaces */
-  --bg-canvas: #f4f6fb;
+  /* Core Surfaces — Warm Ivory Parchment inspired by African flat-vector heritage prints */
+  --bg-canvas: #faf5ee;
   --bg-surface: #ffffff;
-  --bg-surface-subtle: #f8fafd;
-  --bg-surface-hover: #f1f5fb;
-  --border-subtle: #e3e8f2;
-  --border-strong: #cbd5e1;
+  --bg-surface-subtle: #f6efe4;
+  --bg-surface-hover: #efe5d5;
+  --border-subtle: #e8dccb;
+  --border-strong: #d4c2a8;
 
   /* Typography */
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
+  --text-primary: #1a1816;
+  --text-secondary: #4e453b;
+  --text-muted: #766a5c;
   --text-inverse: #ffffff;
 
-  /* Rail (Midnight Indigo Slate) */
-  --rail-bg-top: #0f172a;
-  --rail-bg-bottom: #17233f;
-  --rail-text: #cbd5e1;
+  /* Rail — Deep Obsidian Indigo from Reference Woven Strips */
+  --rail-bg-top: #141d2e;
+  --rail-bg-bottom: #1b2840;
+  --rail-text: #e6dac8;
   --rail-text-hover: #ffffff;
-  --rail-hover: rgba(255, 255, 255, 0.08);
-  --rail-active-bg: #ffffff;
-  --rail-width: 84px;
-  --rail-width-collapsed: 64px;
+  --rail-hover: rgba(234, 126, 27, 0.14);
+  --rail-active-bg: #faf5ee;
+  --rail-width: 88px;
+  --rail-width-collapsed: 68px;
 
-  /* Accent (Default: Royal Indigo) */
-  --accent: #4f46e5;
-  --accent-hover: #4338ca;
-  --accent-soft: #eef2ff;
-  --accent-soft-hover: #e0e7ff;
-  --accent-border: #c7d2fe;
-  --accent-text: #3730a3;
-  --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 55%, #0ea5e9 100%);
+  /* Default Accent: Savanna Heritage (Terracotta Ember + Burnt Gold + Savanna Teal) */
+  --accent: #c84228;
+  --accent-hover: #a8341e;
+  --accent-soft: #fdf1ec;
+  --accent-soft-hover: #fae1d6;
+  --accent-border: #f2c4b3;
+  --accent-text: #9a2f1a;
+  --accent-gold: #ea7e1b;
+  --accent-teal: #0d8a8a;
+  --accent-gradient: linear-gradient(135deg, #c84228 0%, #ea7e1b 58%, #0d8a8a 100%);
 
   /* Semantic Palette */
-  --success: #059669;
-  --success-soft: #ecfdf5;
-  --success-border: #a7f3d0;
+  --success: #1d8358;
+  --success-soft: #eaf7f0;
+  --success-border: #a8dfC4;
   --warning: #d97706;
-  --warning-soft: #fffbeb;
-  --warning-border: #fde68a;
-  --danger: #e11d48;
-  --danger-soft: #fff1f2;
-  --danger-border: #fecdd3;
-  --info: #0284c7;
-  --info-soft: #f0f9ff;
+  --warning-soft: #fef6e4;
+  --warning-border: #f7d99c;
+  --danger: #c83e2b;
+  --danger-soft: #fdeeee;
+  --danger-border: #f5bfb8;
+  --info: #0d8a8a;
+  --info-soft: #e8f6f6;
+
+  /* Woven Geometric Strip Pattern (SVG data URI matching Reference #1 — seamless 1:1 tile!) */
+  --woven-strip-h: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='12' viewBox='0 0 96 12' preserveAspectRatio='none'%3E%3Crect width='96' height='12' fill='%23141d2e'/%3E%3Crect y='0' width='96' height='1.6' fill='%23ea7e1b'/%3E%3Crect y='10.4' width='96' height='1.6' fill='%23c84228'/%3E%3Cpolygon points='12,2 18,6 12,10 6,6' fill='%23ea7e1b'/%3E%3Cpolygon points='12,4 15,6 12,8 9,6' fill='%230d8a8a'/%3E%3Cpolyline points='24,9 30,3 36,9 42,3 48,9' fill='none' stroke='%230d8a8a' stroke-width='1.8'/%3E%3Cpolygon points='60,2 66,6 60,10 54,6' fill='%23c84228'/%3E%3Cpolygon points='60,4 63,6 60,8 57,6' fill='%23f5b041'/%3E%3Cpolygon points='74,3 79,6 74,9' fill='%23ea7e1b'/%3E%3Cpolygon points='90,3 85,6 90,9' fill='%230d8a8a'/%3E%3Crect x='81' y='4.6' width='2.4' height='2.8' fill='%23f5b041'/%3E%3C/svg%3E");
+  --woven-strip-v: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='72' viewBox='0 0 8 72' preserveAspectRatio='none'%3E%3Crect width='8' height='72' fill='%23141d2e'/%3E%3Cpolygon points='4,2 7.5,9 4,16 0.5,9' fill='%23ea7e1b'/%3E%3Cpolygon points='4,5.5 6,9 4,12.5 2,9' fill='%230d8a8a'/%3E%3Crect y='19' width='8' height='2.5' fill='%23c84228'/%3E%3Cpolyline points='1,24 7,29 1,34 7,39 1,44' fill='none' stroke='%23ea7e1b' stroke-width='1.6'/%3E%3Crect y='47' width='8' height='2.5' fill='%230d8a8a'/%3E%3Cpolygon points='4,52 7.5,59 4,66 0.5,59' fill='%23c84228'/%3E%3Cpolygon points='4,55.5 6,59 4,62.5 2,59' fill='%23f5b041'/%3E%3Crect y='69' width='8' height='2' fill='%23ea7e1b'/%3E%3C/svg%3E");
 
   /* Shadows & Radii */
   --radius-xs: 6px;
@@ -56,38 +62,50 @@
   --radius-md: 14px;
   --radius-lg: 18px;
   --radius-pill: 999px;
-  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
-  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.04);
-  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
-  --shadow-lg: 0 22px 50px rgba(15, 23, 42, 0.18), 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-xs: 0 1px 2px rgba(26, 24, 22, 0.06);
+  --shadow-sm: 0 3px 10px rgba(26, 24, 22, 0.06), 0 1px 2px rgba(26, 24, 22, 0.04);
+  --shadow-md: 0 10px 28px rgba(26, 24, 22, 0.10), 0 2px 6px rgba(26, 24, 22, 0.05);
+  --shadow-lg: 0 22px 50px rgba(20, 29, 46, 0.22), 0 4px 12px rgba(20, 29, 46, 0.10);
 
   --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 /* Accent Theme Presets */
+[data-accent="indigo"] {
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-soft: #eef2ff;
+  --accent-soft-hover: #e0e7ff;
+  --accent-border: #c7d2fe;
+  --accent-text: #3730a3;
+  --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 55%, #0ea5e9 100%);
+  --rail-bg-top: #0f172a;
+  --rail-bg-bottom: #17233f;
+}
+
 [data-accent="teal"] {
-  --accent: #0d9488;
-  --accent-hover: #0f766e;
-  --accent-soft: #f0fdfa;
-  --accent-soft-hover: #ccfbf1;
-  --accent-border: #99f6e4;
-  --accent-text: #115e59;
-  --accent-gradient: linear-gradient(135deg, #0d9488 0%, #14b8a6 60%, #0ea5e9 100%);
-  --rail-bg-top: #0b1f26;
-  --rail-bg-bottom: #122e38;
+  --accent: #0d8a8a;
+  --accent-hover: #0a6e6e;
+  --accent-soft: #e8f6f6;
+  --accent-soft-hover: #d1eded;
+  --accent-border: #9ad7d7;
+  --accent-text: #0a5e5e;
+  --accent-gradient: linear-gradient(135deg, #0d8a8a 0%, #14b8a6 58%, #ea7e1b 100%);
+  --rail-bg-top: #0e2429;
+  --rail-bg-bottom: #16363d;
 }
 
 [data-accent="plum"] {
-  --accent: #7c3aed;
-  --accent-hover: #6d28d9;
-  --accent-soft: #f5f3ff;
-  --accent-soft-hover: #ede9fe;
-  --accent-border: #ddd6fe;
-  --accent-text: #5b21b6;
-  --accent-gradient: linear-gradient(135deg, #7c3aed 0%, #a855f7 55%, #ec4899 100%);
-  --rail-bg-top: #1a102b;
-  --rail-bg-bottom: #261742;
+  --accent: #8b2fc9;
+  --accent-hover: #7021a6;
+  --accent-soft: #f7eefe;
+  --accent-soft-hover: #eddbfc;
+  --accent-border: #d9b6f5;
+  --accent-text: #5d188c;
+  --accent-gradient: linear-gradient(135deg, #8b2fc9 0%, #c84228 58%, #ea7e1b 100%);
+  --rail-bg-top: #1d112b;
+  --rail-bg-bottom: #2c1a40;
 }
 
 [data-accent="ocean"] {
@@ -97,37 +115,37 @@
   --accent-soft-hover: #e0f2fe;
   --accent-border: #bae6fd;
   --accent-text: #075985;
-  --accent-gradient: linear-gradient(135deg, #0284c7 0%, #0ea5e9 55%, #14b8a6 100%);
-  --rail-bg-top: #0c1c2e;
-  --rail-bg-bottom: #132c47;
+  --accent-gradient: linear-gradient(135deg, #0284c7 0%, #0d8a8a 60%, #ea7e1b 100%);
+  --rail-bg-top: #0d1e30;
+  --rail-bg-bottom: #16304b;
 }
 
-/* Dark Theme */
+/* Warm Obsidian Dark Theme */
 [data-theme="dark"] {
-  --bg-canvas: #0b1120;
-  --bg-surface: #11192c;
-  --bg-surface-subtle: #162138;
-  --bg-surface-hover: #1d2b47;
-  --border-subtle: #24334f;
-  --border-strong: #36496b;
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
-  --rail-active-bg: #1e293b;
-  --accent-soft: rgba(99, 102, 241, 0.16);
-  --accent-soft-hover: rgba(99, 102, 241, 0.24);
-  --accent-border: rgba(129, 140, 248, 0.35);
-  --accent-text: #a5b4fc;
-  --success-soft: rgba(16, 185, 129, 0.15);
+  --bg-canvas: #0f141e;
+  --bg-surface: #171f2e;
+  --bg-surface-subtle: #1e283b;
+  --bg-surface-hover: #27344c;
+  --border-subtle: #2c3a54;
+  --border-strong: #3e5070;
+  --text-primary: #faf5ee;
+  --text-secondary: #dfd3c3;
+  --text-muted: #a69a8b;
+  --rail-active-bg: #243148;
+  --accent-soft: rgba(234, 126, 27, 0.16);
+  --accent-soft-hover: rgba(234, 126, 27, 0.25);
+  --accent-border: rgba(234, 126, 27, 0.38);
+  --accent-text: #f7b06b;
+  --success-soft: rgba(29, 131, 88, 0.18);
   --success-border: rgba(52, 211, 153, 0.35);
-  --warning-soft: rgba(245, 158, 11, 0.15);
+  --warning-soft: rgba(234, 126, 27, 0.18);
   --warning-border: rgba(251, 191, 36, 0.35);
-  --danger-soft: rgba(244, 63, 94, 0.16);
-  --danger-border: rgba(251, 113, 133, 0.35);
-  --info-soft: rgba(14, 165, 233, 0.16);
-  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.32);
-  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.42);
-  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.58);
+  --danger-soft: rgba(200, 62, 43, 0.20);
+  --danger-border: rgba(248, 113, 113, 0.38);
+  --info-soft: rgba(13, 138, 138, 0.20);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.62);
 }
 
 /* High-Contrast Accessibility Mode */
@@ -226,7 +244,7 @@ a:hover {
   width: 100%;
 }
 
-/* Global Left Navigation Rail */
+/* Global Left Navigation Rail with Signature Woven Geometric Right Trim */
 .nav-rail {
   position: fixed;
   top: 0;
@@ -238,10 +256,32 @@ a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding-right: 7px;
   z-index: 400;
   transition: width 0.22s cubic-bezier(0.22, 1, 0.36, 1);
-  border-right: 1px solid rgba(255, 255, 255, 0.07);
   user-select: none;
+}
+.nav-rail::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 7px;
+  background-image: var(--woven-strip-v);
+  background-repeat: repeat-y;
+  background-size: 7px 64px;
+  pointer-events: none;
+}
+
+/* Signature Horizontal Woven Textile Trim Utility */
+.woven-trim-bar {
+  height: 10px;
+  width: 100%;
+  background-image: var(--woven-strip-h);
+  background-repeat: repeat-x;
+  background-size: 96px 10px;
+  flex-shrink: 0;
 }
 
 .app-shell.rail-collapsed .nav-rail {
@@ -261,18 +301,20 @@ a:hover {
   color: #ffffff;
 }
 .rail-brand-mark {
-  width: 42px;
-  height: 42px;
+  width: 46px;
+  height: 46px;
   border-radius: 13px;
-  background: var(--accent-gradient);
+  background: linear-gradient(145deg, #1b2840 0%, #141d2e 100%);
+  border: 2px solid #ea7e1b;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.38);
-  transition: transform 0.2s ease;
+  box-shadow: 0 6px 18px rgba(234, 126, 27, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .rail-brand:hover .rail-brand-mark {
   transform: scale(1.06);
+  box-shadow: 0 8px 22px rgba(234, 126, 27, 0.42);
 }
 .rail-brand-name {
   font-size: 10px;
@@ -794,17 +836,30 @@ a:hover {
 .alert-banner {
   position: relative;
   border-radius: var(--radius-lg);
-  border: 1px solid var(--accent-border);
+  border: 1px solid var(--border-subtle);
   background: var(--bg-surface);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
   display: flex;
+  flex-direction: column;
   margin-bottom: 24px;
+}
+.alert-banner::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 12px;
+  background-image: var(--woven-strip-h);
+  background-repeat: repeat-x;
+  background-size: 96px 12px;
+}
+.alert-banner-inner {
+  display: flex;
 }
 .alert-banner-stripe {
   width: 44px;
-  background: var(--accent-gradient);
-  color: #ffffff;
+  background: linear-gradient(180deg, #141d2e 0%, #0d8a8a 100%);
+  color: #f5b041;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -848,10 +903,10 @@ a:hover {
   gap: 8px;
 }
 .alert-panel-head.deadlines {
-  background: linear-gradient(90deg, #0f172a, #1e293b);
+  background: linear-gradient(90deg, #141d2e, #0d8a8a);
 }
 .alert-panel-head.payments {
-  background: linear-gradient(90deg, #9f1239, #be123c);
+  background: linear-gradient(90deg, #c84228, #ea7e1b);
 }
 .alert-panel-body {
   padding: 12px 14px;
@@ -2418,17 +2473,44 @@ a:hover {
   grid-template-columns: minmax(380px, 1.05fr) minmax(420px, 1fr);
 }
 .auth-hero {
+  position: relative;
   background:
-    radial-gradient(circle at 18% 18%, rgba(99, 102, 241, 0.38), transparent 48%),
-    radial-gradient(circle at 82% 84%, rgba(13, 148, 136, 0.30), transparent 46%),
-    linear-gradient(160deg, #0b1120 0%, #131f3a 58%, #0f172a 100%);
+    radial-gradient(circle at 20% 18%, rgba(234, 126, 27, 0.34), transparent 46%),
+    radial-gradient(circle at 82% 84%, rgba(13, 138, 138, 0.34), transparent 48%),
+    radial-gradient(circle at 75% 22%, rgba(200, 66, 40, 0.24), transparent 40%),
+    linear-gradient(160deg, #141d2e 0%, #1b2840 55%, #111827 100%);
   color: #ffffff;
-  padding: 56px 52px;
+  padding: 56px 52px 56px 76px;
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
+}
+.auth-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 24px;
+  background-image: var(--woven-strip-v);
+  background-repeat: repeat-y;
+  background-size: 24px 180px;
+}
+.auth-hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 24px;
+  right: 0;
+  height: 12px;
+  background-image: var(--woven-strip-h);
+  background-repeat: repeat-x;
+  background-size: 96px 12px;
 }
 .auth-hero-inner {
+  position: relative;
+  z-index: 2;
   max-width: 490px;
 }
 .auth-headline {
@@ -2442,7 +2524,7 @@ a:hover {
   margin: 0 0 32px;
   font-size: 15px;
   line-height: 1.65;
-  color: rgba(226, 232, 240, 0.85);
+  color: rgba(246, 239, 228, 0.88);
 }
 .auth-feature-list {
   display: flex;
@@ -2456,14 +2538,14 @@ a:hover {
   padding: 14px 16px;
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(234, 126, 27, 0.22);
 }
 .auth-feature-icon {
   width: 38px;
   height: 38px;
   border-radius: 11px;
-  background: rgba(99, 102, 241, 0.25);
-  color: #a5b4fc;
+  background: rgba(234, 126, 27, 0.22);
+  color: #f7b955;
   display: flex;
   align-items: center;
   justify-content: center;

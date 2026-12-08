@@ -3,9 +3,16 @@
  */
 
 export const ICONS = {
-  luminaLogo: `<svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M14 2.5L23.5 8V20L14 25.5L4.5 20V8L14 2.5Z" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.45"/>
-    <path d="M14 5.5L16.7 11.3L22.5 14L16.7 16.7L14 22.5L11.3 16.7L5.5 14L11.3 11.3L14 5.5Z" fill="white"/>
+  // Bespoke Lumina African Heritage Emblem: Woven Concentric Diamond + Radiant Triangular-Ray Sun
+  luminaLogo: `<svg width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <polygon points="20,2.5 36.5,20 20,37.5 3.5,20" fill="none" stroke="#EA7E1B" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="20,7.5 31.5,20 20,32.5 8.5,20" fill="#0D8A8A" stroke="#F5B041" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="20,10.5 22,14 18,14" fill="#F5B041"/>
+    <polygon points="20,29.5 22,26 18,26" fill="#F5B041"/>
+    <polygon points="10.5,20 14,18 14,22" fill="#F5B041"/>
+    <polygon points="29.5,20 26,18 26,22" fill="#F5B041"/>
+    <circle cx="20" cy="20" r="4.6" fill="#C84228" stroke="#FAF5EE" stroke-width="1.6"/>
+    <circle cx="20" cy="20" r="1.8" fill="#FAF5EE"/>
   </svg>`,
 
   dashboard: `<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v-4"/><path d="m12 13 3.5-3.5"/><path d="M4.6 18.4A9 9 0 1 1 19.4 18.4"/><path d="M8 20h8"/></svg>`,
@@ -63,58 +70,90 @@ export const ICONS = {
 };
 
 /**
- * Generates bespoke SVG cover artwork tailored to each academic subject + course accent color.
+ * Generates bespoke African-heritage geometric woven textile SVG cover artwork for each course.
  */
 export function courseBannerSVG(style, color) {
-  const safeColor = color || "#4F46E5";
+  const safeColor = color || "#C84228";
   const overlays = {
     network: `
-      <g opacity="0.22" stroke="white" stroke-width="1.6" fill="none">
-        <circle cx="160" cy="64" r="32"/><circle cx="160" cy="64" r="54" stroke-dasharray="4 4"/>
-        <circle cx="66" cy="40" r="10"/><circle cx="255" cy="38" r="10"/><circle cx="78" cy="100" r="8"/><circle cx="246" cy="98" r="9"/>
-        <line x1="76" y1="44" x2="128" y2="58"/><line x1="245" y1="42" x2="192" y2="58"/>
-        <line x1="86" y1="96" x2="132" y2="76"/><line x1="238" y1="92" x2="190" y2="76"/>
+      <g opacity="0.9">
+        <rect x="0" y="108" width="320" height="20" fill="#141d2e" opacity="0.82"/>
+        <polyline points="0,118 16,111 32,118 48,111 64,118 80,111 96,118 112,111 128,118 144,111 160,118 176,111 192,118 208,111 224,118 240,111 256,118 272,111 288,118 304,111 320,118" fill="none" stroke="#EA7E1B" stroke-width="2.4"/>
       </g>
-      <g fill="white" opacity="0.88"><rect x="148" y="54" width="24" height="20" rx="4"/><path d="M153 54v-5a7 7 0 0 1 14 0v5" fill="none" stroke="white" stroke-width="2.2"/></g>`,
+      <g stroke="#FAF5EE" stroke-width="1.8" fill="none" opacity="0.32">
+        <polygon points="160,12 204,56 160,100 116,56"/>
+        <polygon points="160,24 192,56 160,88 128,56" stroke="#F5B041"/>
+        <line x1="60" y1="56" x2="116" y2="56"/><line x1="204" y1="56" x2="260" y2="56"/>
+        <polygon points="60,44 72,56 60,68 48,56"/><polygon points="260,44 272,56 260,68 248,56"/>
+      </g>
+      <g fill="#FAF5EE" opacity="0.92"><rect x="148" y="46" width="24" height="20" rx="4"/><path d="M153 46v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#FAF5EE" stroke-width="2.2"/></g>`,
     assembly: `
-      <g fill="white" opacity="0.16" font-family="monospace" font-size="13" font-weight="700">
-        <text x="16" y="28">01001101 01101111 01110110</text>
-        <text x="26" y="54">MOV RAX, [RDI + 0x08]</text>
-        <text x="14" y="82">11010010 00110101 10101110</text>
-        <text x="38" y="110">PUSH RBP · CALL sum_list</text>
+      <rect x="0" y="108" width="320" height="20" fill="#141d2e" opacity="0.82"/>
+      <g fill="#EA7E1B" opacity="0.95">
+        <polygon points="20,112 28,118 20,124 12,118"/><polygon points="60,112 68,118 60,124 52,118"/><polygon points="100,112 108,118 100,124 92,118"/>
+        <polygon points="140,112 148,118 140,124 132,118"/><polygon points="180,112 188,118 180,124 172,118"/><polygon points="220,112 228,118 220,124 212,118"/>
+        <polygon points="260,112 268,118 260,124 252,118"/><polygon points="300,112 308,118 300,124 292,118"/>
       </g>
-      <rect x="218" y="26" width="76" height="76" rx="14" fill="white" opacity="0.14"/>
-      <rect x="234" y="42" width="44" height="44" rx="8" stroke="white" stroke-width="2" fill="none" opacity="0.65"/>`,
+      <g fill="#FAF5EE" opacity="0.2" font-family="monospace" font-size="12.5" font-weight="700">
+        <text x="16" y="28">01001101 · MOV RAX, [RDI]</text>
+        <text x="16" y="54">PUSH RBP · CALL sum_list</text>
+        <text x="16" y="80">11010010 · 10101110</text>
+      </g>
+      <g transform="translate(226, 20)">
+        <polygon points="36,4 68,36 36,68 4,36" fill="#EA7E1B" opacity="0.28" stroke="#F5B041" stroke-width="2"/>
+        <polygon points="36,16 56,36 36,56 16,36" fill="none" stroke="#FAF5EE" stroke-width="2"/>
+        <circle cx="36" cy="36" r="6" fill="#F5B041"/>
+      </g>`,
     server: `
-      <g opacity="0.22" fill="white">
-        <rect x="34" y="26" width="110" height="22" rx="5"/><rect x="34" y="54" width="110" height="22" rx="5"/><rect x="34" y="82" width="110" height="22" rx="5"/>
+      <rect x="0" y="108" width="320" height="20" fill="#141d2e" opacity="0.82"/>
+      <g stroke="#0D8A8A" stroke-width="2.4" fill="none"><polyline points="0,122 14,113 28,122 42,113 56,122 70,113 84,122 98,113 112,122 126,113 140,122 154,113 168,122 182,113 196,122 210,113 224,122 238,113 252,122 266,113 280,122 294,113 308,122 320,113"/></g>
+      <g opacity="0.26" fill="#FAF5EE">
+        <rect x="28" y="22" width="114" height="20" rx="4"/><rect x="28" y="48" width="114" height="20" rx="4"/><rect x="28" y="74" width="114" height="20" rx="4"/>
       </g>
-      <g fill="white" opacity="0.8">
-        <circle cx="48" cy="37" r="3"/><circle cx="48" cy="65" r="3"/><circle cx="48" cy="93" r="3"/>
-        <rect x="200" y="34" width="38" height="32" rx="4" opacity="0.55"/><rect x="244" y="34" width="38" height="32" rx="4" opacity="0.8"/>
-        <rect x="200" y="72" width="38" height="32" rx="4" opacity="0.8"/><rect x="244" y="72" width="38" height="32" rx="4" opacity="0.55"/>
+      <g fill="#F5B041">
+        <circle cx="42" cy="32" r="3"/><circle cx="42" cy="58" r="3"/><circle cx="42" cy="84" r="3"/>
+      </g>
+      <g transform="translate(206, 20)" stroke="#F5B041" stroke-width="2" fill="rgba(234,126,27,0.2)">
+        <polygon points="40,0 80,40 40,80 0,40"/><polygon points="40,16 64,40 40,64 16,40" fill="rgba(13,138,138,0.45)"/>
       </g>`,
     calculus: `
-      <path d="M 16 96 C 72 16, 128 118, 192 42 S 276 26, 308 82" stroke="white" stroke-width="3" fill="none" opacity="0.72"/>
-      <path d="M 16 108 L 308 108 M 52 16 L 52 118" stroke="white" stroke-width="1.2" opacity="0.28"/>
-      <text x="214" y="46" fill="white" opacity="0.45" font-size="32" font-family="serif" font-style="italic">∫ f(x)dx</text>`,
+      <rect x="0" y="108" width="320" height="20" fill="#141d2e" opacity="0.82"/>
+      <g fill="#F5B041"><polygon points="0,118 16,111 16,125"/><polygon points="32,118 48,111 48,125"/><polygon points="64,118 80,111 80,125"/><polygon points="96,118 112,111 112,125"/><polygon points="128,118 144,111 144,125"/><polygon points="160,118 176,111 176,125"/><polygon points="192,118 208,111 208,125"/><polygon points="224,118 240,111 240,125"/><polygon points="256,118 272,111 272,125"/><polygon points="288,118 304,111 304,125"/></g>
+      <path d="M 16 88 C 72 14, 128 102, 192 38 S 276 22, 308 74" stroke="#F5B041" stroke-width="3.2" fill="none" opacity="0.88"/>
+      <text x="206" y="48" fill="#FAF5EE" opacity="0.52" font-size="30" font-family="serif" font-style="italic">∫ f(x)dx</text>`,
     flowchart: `
-      <g stroke="white" stroke-width="1.8" fill="rgba(255,255,255,0.14)" opacity="0.75">
-        <rect x="44" y="24" width="76" height="28" rx="14"/>
-        <polygon points="164,26 208,52 164,78 120,52"/>
-        <rect x="226" y="74" width="68" height="28" rx="6"/>
-        <line x1="82" y1="52" x2="120" y2="52"/><line x1="208" y1="52" x2="260" y2="74"/>
+      <rect x="0" y="108" width="320" height="20" fill="#141d2e" opacity="0.82"/>
+      <polyline points="0,118 20,112 40,118 60,112 80,118 100,112 120,118 140,112 160,118 180,112 200,118 220,112 240,118 260,112 280,118 300,112 320,118" fill="none" stroke="#C84228" stroke-width="2.5"/>
+      <g stroke="#FAF5EE" stroke-width="2" fill="rgba(234,126,27,0.22)" opacity="0.88">
+        <rect x="34" y="26" width="72" height="28" rx="14"/>
+        <polygon points="160,22 202,52 160,82 118,52" fill="rgba(13,138,138,0.4)"/>
+        <rect x="226" y="64" width="66" height="28" rx="6"/>
+        <line x1="106" y1="40" x2="132" y2="40"/><line x1="202" y1="52" x2="259" y2="64"/>
       </g>`,
     literature: `
-      <g fill="white" opacity="0.22">
-        <path d="M160 98 C130 82, 85 82, 54 96 V34 C85 20, 130 22, 160 40 C190 22, 235 20, 266 34 V96 C235 82, 190 82, 160 98Z"/>
+      <rect x="0" y="108" width="320" height="20" fill="#141d2e" opacity="0.82"/>
+      <g fill="#EA7E1B"><circle cx="24" cy="118" r="4"/><circle cx="64" cy="118" r="4" fill="#0D8A8A"/><circle cx="104" cy="118" r="4"/><circle cx="144" cy="118" r="4" fill="#C84228"/><circle cx="184" cy="118" r="4"/><circle cx="224" cy="118" r="4" fill="#0D8A8A"/><circle cx="264" cy="118" r="4"/><circle cx="304" cy="118" r="4" fill="#C84228"/></g>
+      <g transform="translate(228, 22)">
+        <circle cx="32" cy="32" r="16" fill="#F5B041"/>
+        <g fill="#EA7E1B">
+          <polygon points="32,4 37,13 27,13"/><polygon points="32,60 37,51 27,51"/>
+          <polygon points="4,32 13,27 13,37"/><polygon points="60,32 51,27 51,37"/>
+          <polygon points="12,12 20,16 16,20"/><polygon points="52,52 44,48 48,44"/>
+          <polygon points="52,12 44,16 48,20"/><polygon points="12,52 20,48 16,44"/>
+        </g>
       </g>
-      <path d="M160 40 V98" stroke="white" stroke-width="2" opacity="0.6"/>
-      <circle cx="240" cy="30" r="24" fill="white" opacity="0.14"/>`,
+      <path d="M134 90 C108 76, 68 76, 42 88 V32 C68 20, 108 22, 134 38 C160 22, 198 20, 224 32 V88 C198 76, 160 76, 134 90Z" fill="#FAF5EE" opacity="0.22"/>`,
     community: `
-      <g fill="white" opacity="0.22">
-        <circle cx="95" cy="52" r="20"/><circle cx="160" cy="46" r="24"/><circle cx="225" cy="52" r="20"/>
-        <path d="M60 112 C64 84, 126 84, 130 112 Z"/><path d="M118 116 C124 80, 196 80, 202 116 Z"/><path d="M190 112 C194 84, 256 84, 260 112 Z"/>
+      <rect x="0" y="108" width="320" height="20" fill="#141d2e" opacity="0.82"/>
+      <polyline points="0,120 16,112 32,120 48,112 64,120 80,112 96,120 112,112 128,120 144,112 160,120 176,112 192,120 208,112 224,120 240,112 256,120 272,112 288,120 304,112 320,120" fill="none" stroke="#F5B041" stroke-width="2.4"/>
+      <g transform="translate(128, 18)">
+        <circle cx="32" cy="34" r="18" fill="#F5B041" opacity="0.9"/>
+        <polygon points="32,4 38,14 26,14" fill="#FAF5EE"/><polygon points="32,64 38,54 26,54" fill="#FAF5EE"/>
+        <polygon points="2,34 12,28 12,40" fill="#FAF5EE"/><polygon points="62,34 52,28 52,40" fill="#FAF5EE"/>
+        <circle cx="32" cy="34" r="8" fill="#C84228"/>
+      </g>
+      <g stroke="#FAF5EE" stroke-width="2" fill="none" opacity="0.35">
+        <polygon points="64,34 86,56 64,78 42,56"/><polygon points="256,34 278,56 256,78 234,56"/>
       </g>`,
   };
 
@@ -122,12 +161,10 @@ export function courseBannerSVG(style, color) {
     <defs>
       <linearGradient id="cg-${style}-${safeColor.replace("#", "")}" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0%" stop-color="${safeColor}"/>
-        <stop offset="100%" stop-color="#0f172a" stop-opacity="0.88"/>
+        <stop offset="100%" stop-color="#141d2e" stop-opacity="0.94"/>
       </linearGradient>
     </defs>
     <rect width="320" height="128" fill="url(#cg-${style}-${safeColor.replace("#", "")})"/>
-    <circle cx="290" cy="-10" r="80" fill="white" opacity="0.08"/>
-    <circle cx="20" cy="135" r="70" fill="white" opacity="0.06"/>
     ${overlays[style] || overlays.network}
   </svg>`;
 }

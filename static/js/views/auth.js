@@ -14,14 +14,20 @@ export function renderAuthScreen(authInfo, ui) {
 
   return `
     <div class="auth-layout">
-      <!-- Left Institutional Brand Panel -->
+      <!-- Left Institutional Brand Panel (African Woven Geometric Heritage Backdrop) -->
       <section class="auth-hero">
+        <!-- Subtle decorative Savanna Sun & Woven Diamond watermark -->
+        <svg style="position:absolute;right:-58px;top:-48px;width:260px;height:260px;opacity:0.14;pointer-events:none;" viewBox="0 0 200 200" fill="none">
+          <polygon points="100,12 188,100 100,188 12,100" stroke="#EA7E1B" stroke-width="5"/>
+          <polygon points="100,36 164,100 100,164 36,100" stroke="#0D8A8A" stroke-width="5"/>
+          <circle cx="100" cy="100" r="28" fill="#F5B041"/>
+        </svg>
         <div class="auth-hero-inner">
           <div style="display:flex;align-items:center;gap:14px;margin-bottom:34px;">
-            <div class="rail-brand-mark" style="width:52px;height:52px;border-radius:16px;">${ICONS.luminaLogo}</div>
+            <div class="rail-brand-mark" style="width:56px;height:56px;border-radius:16px;">${ICONS.luminaLogo}</div>
             <div>
-              <div style="font-size:24px;font-weight:800;letter-spacing:-0.02em;color:#fff;line-height:1.1;">Lumina</div>
-              <div style="font-size:12.5px;color:rgba(255,255,255,0.72);font-weight:600;">${esc(authInfo?.campus || "Sierra Valley College")} · Student Hub</div>
+              <div style="font-size:26px;font-weight:800;letter-spacing:-0.02em;color:#fff;line-height:1.1;">Lumina</div>
+              <div style="font-size:12.5px;color:#f5d5a8;font-weight:600;">${esc(authInfo?.campus || "Sierra Valley College")} · Student Hub</div>
             </div>
           </div>
 

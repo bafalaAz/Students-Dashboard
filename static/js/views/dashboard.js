@@ -26,37 +26,39 @@ export function renderDashboard(ctx) {
   const bannerHtml = !prefs.banner_dismissed
     ? `
     <section class="alert-banner" aria-label="Campus Announcements">
-      <div class="alert-banner-stripe">${ICONS.info}</div>
-      <div class="alert-banner-content">
-        <div class="alert-banner-top">
-          <div class="alert-banner-heading">Your Next Steps <span class="badge badge-success">Action Needed</span></div>
-          <button class="btn btn-ghost btn-icon" data-action="dismiss-banner" title="Dismiss banner" aria-label="Dismiss banner">${ICONS.close}</button>
-        </div>
-        <div class="alert-columns">
-          <div class="alert-panel">
-            <div class="alert-panel-head deadlines">${ICONS.calendar} Important Deadlines</div>
-            <div class="alert-panel-body">
-              Did you <a href="#" data-action="toast-link" data-label="Winter/Spring Class Registration">register for classes</a> in the Winter or Spring? Don't risk losing your spot!
-              <ul>
-                <li><strong>12/3/26:</strong> Payments due for Winter/Spring classes.</li>
-                <li><strong>12/4/26:</strong> Students who haven't paid or confirmed Financial Aid arrangements are dropped from classes.</li>
-              </ul>
+      <div class="alert-banner-inner">
+        <div class="alert-banner-stripe">${ICONS.info}</div>
+        <div class="alert-banner-content">
+          <div class="alert-banner-top">
+            <div class="alert-banner-heading">Your Next Steps <span class="badge badge-success">Action Needed</span></div>
+            <button class="btn btn-ghost btn-icon" data-action="dismiss-banner" title="Dismiss banner" aria-label="Dismiss banner">${ICONS.close}</button>
+          </div>
+          <div class="alert-columns">
+            <div class="alert-panel">
+              <div class="alert-panel-head deadlines">${ICONS.calendar} Important Deadlines</div>
+              <div class="alert-panel-body">
+                Did you <a href="#" data-action="toast-link" data-label="Winter/Spring Class Registration">register for classes</a> in the Winter or Spring? Don't risk losing your spot!
+                <ul>
+                  <li><strong>12/3/26:</strong> Payments due for Winter/Spring classes.</li>
+                  <li><strong>12/4/26:</strong> Students who haven't paid or confirmed Financial Aid arrangements are dropped from classes.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="alert-panel">
+              <div class="alert-panel-head payments">${ICONS.award} Make Payments</div>
+              <div class="alert-panel-body">
+                You can make payment or confirm your Financial Aid arrangements in <a href="#" data-action="toast-link" data-label="MyPortal Account Summary">MyPortal</a>:
+                <ul>
+                  <li>Check your <strong>Account Summary</strong> for details regarding fees.</li>
+                  <li><strong>Need help?</strong> Learn more about <a href="#" data-action="toast-link" data-label="Tuition & Payment Guide">Tuition &amp; Payment</a> or <a href="#" data-action="toast-link" data-label="Financial Aid Office">Financial Aid</a>.</li>
+                </ul>
+              </div>
             </div>
           </div>
-          <div class="alert-panel">
-            <div class="alert-panel-head payments">${ICONS.award} Make Payments</div>
-            <div class="alert-panel-body">
-              You can make payment or confirm your Financial Aid arrangements in <a href="#" data-action="toast-link" data-label="MyPortal Account Summary">MyPortal</a>:
-              <ul>
-                <li>Check your <strong>Account Summary</strong> for details regarding fees.</li>
-                <li><strong>Need help?</strong> Learn more about <a href="#" data-action="toast-link" data-label="Tuition & Payment Guide">Tuition &amp; Payment</a> or <a href="#" data-action="toast-link" data-label="Financial Aid Office">Financial Aid</a>.</li>
-              </ul>
-            </div>
+          <div class="alert-banner-foot">
+            <span>Message from <strong>${esc(profile.campus)}</strong></span>
+            <a href="#" data-action="open-calendar" style="font-weight:700;">View full academic calendar →</a>
           </div>
-        </div>
-        <div class="alert-banner-foot">
-          <span>Message from <strong>${esc(profile.campus)}</strong></span>
-          <a href="#" data-action="open-calendar" style="font-weight:700;">View full academic calendar →</a>
         </div>
       </div>
     </section>`

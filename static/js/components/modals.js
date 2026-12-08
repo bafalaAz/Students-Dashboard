@@ -5,11 +5,12 @@
 import { esc, formatDueBadge, formatShortDate } from "../api.js";
 import { ICONS } from "../icons.js";
 
-const COURSE_SWATCHES = ["#4F46E5", "#0D9488", "#7C3AED", "#0284C7", "#D97706", "#E11D48", "#059669", "#9333EA"];
+const COURSE_SWATCHES = ["#C84228", "#EA7E1B", "#0D8A8A", "#1D8358", "#1B2840", "#8B2FC9", "#0284C7", "#B93224"];
 const ACCENTS = [
+  { id: "heritage", name: "Savanna Heritage", hex: "#C84228" },
+  { id: "teal", name: "Kente Teal", hex: "#0D8A8A" },
   { id: "indigo", name: "Royal Indigo", hex: "#4F46E5" },
-  { id: "teal", name: "Emerald Teal", hex: "#0D9488" },
-  { id: "plum", name: "Velvet Plum", hex: "#7C3AED" },
+  { id: "plum", name: "Velvet Plum", hex: "#8B2FC9" },
   { id: "ocean", name: "Pacific Ocean", hex: "#0284C7" },
 ];
 

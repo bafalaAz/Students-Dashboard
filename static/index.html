@@ -1,41 +1,33 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light" data-accent="indigo" data-contrast="normal" data-dyslexia="false">
+<html lang="en" data-theme="light" data-accent="heritage" data-contrast="normal" data-dyslexia="false">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lumina — School Learning Hub</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23141d2e'/%3E%3Cpolygon points='20,5 33,20 20,35 7,20' fill='none' stroke='%23ea7e1b' stroke-width='2.6'/%3E%3Cpolygon points='20,10 28,20 20,30 12,20' fill='%230d8a8a'/%3E%3Ccircle cx='20' cy='20' r='4.2' fill='%23f5b041'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body>
-  <!-- School Sign-In & Registration Screen (Shown when unauthenticated) -->
+  <!-- School Sign-In & Registration Screen -->
   <div id="auth-root" class="auth-root hidden"></div>
 
   <!-- Authenticated LMS Shell -->
   <div id="app" class="app-shell hidden">
-    <!-- Collapsible Left Global Navigation Rail -->
     <aside id="nav-rail" class="nav-rail" aria-label="Global Navigation"></aside>
 
-    <!-- Slide-out Drawer Overlay (Account, Courses, History, Help) -->
     <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
     <aside id="slide-drawer" class="slide-drawer hidden" aria-label="Navigation Drawer"></aside>
 
-    <!-- Main Workspace Area -->
     <div class="workspace-wrapper">
       <header id="utility-bar" class="utility-bar"></header>
       <main id="main-content" class="main-content" tabindex="-1"></main>
     </div>
 
-    <!-- Floating Pulse / Pronto Course Chat Widget -->
     <div id="chat-widget-root" class="chat-widget-root"></div>
-
-    <!-- Global Modal Host -->
     <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
-
-    <!-- Command Palette (Ctrl+K / Cmd+K) -->
     <div id="cmd-root" class="cmd-root hidden" role="dialog" aria-modal="true" aria-label="Quick Jump Search"></div>
   </div>
 
-  <!-- Toast Notifications (works on both Auth and App screens) -->
   <div id="toast-root" class="toast-root" aria-live="polite"></div>
 
   <script type="module" src="/js/app.js"></script>

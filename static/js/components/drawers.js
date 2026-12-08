@@ -6,9 +6,10 @@ import { esc } from "../api.js";
 import { helpMascotSVG, ICONS } from "../icons.js";
 
 const ACCENT_THEMES = [
+  { id: "heritage", label: "Savanna Heritage", swatch: "#C84228" },
+  { id: "teal", label: "Kente Teal", swatch: "#0D8A8A" },
   { id: "indigo", label: "Royal Indigo", swatch: "#4F46E5" },
-  { id: "teal", label: "Emerald Teal", swatch: "#0D9488" },
-  { id: "plum", label: "Velvet Plum", swatch: "#7C3AED" },
+  { id: "plum", label: "Velvet Plum", swatch: "#8B2FC9" },
   { id: "ocean", label: "Pacific Ocean", swatch: "#0284C7" },
 ];
 

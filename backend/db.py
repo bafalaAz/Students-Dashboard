@@ -80,7 +80,7 @@ CREATE TABLE IF NOT EXISTS preferences (
     user_id INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
     dashboard_view TEXT NOT NULL DEFAULT 'modern',
     theme_mode TEXT NOT NULL DEFAULT 'light',
-    accent_theme TEXT NOT NULL DEFAULT 'indigo',
+    accent_theme TEXT NOT NULL DEFAULT 'heritage',
     high_contrast INTEGER NOT NULL DEFAULT 0,
     dyslexia_font INTEGER NOT NULL DEFAULT 0,
     show_summary_counts INTEGER NOT NULL DEFAULT 1,
@@ -412,7 +412,7 @@ def seed_database(conn: sqlite3.Connection) -> None:
 
     # Preferences per user (distinct themes so switching accounts feels immediately personal!)
     cur.execute(
-        "INSERT INTO preferences (user_id, accent_theme, theme_mode) VALUES (?, 'indigo', 'light')",
+        "INSERT INTO preferences (user_id, accent_theme, theme_mode) VALUES (?, 'heritage', 'light')",
         (alex_id,),
     )
     cur.execute(
@@ -420,63 +420,63 @@ def seed_database(conn: sqlite3.Connection) -> None:
         (samira_id,),
     )
     cur.execute(
-        "INSERT INTO preferences (user_id, accent_theme, theme_mode) VALUES (?, 'ocean', 'light')",
+        "INSERT INTO preferences (user_id, accent_theme, theme_mode) VALUES (?, 'heritage', 'light')",
         (prof_id,),
     )
 
-    # 2. Seed Courses
+    # 2. Seed Courses (Curated African Heritage palette: Terracotta, Savanna Teal, Burnt Amber, Obsidian, Acacia Green)
     courses = [
         (
             "cnt-69", "CNT 69 · Sec A01 (20772)", "Computer Networking Technology 69", "Fall 2026",
-            "Prof. Tariq Mansour", None, "#4F46E5", "network", "Updated Friday", 4.0, 1,
+            "Prof. Tariq Mansour", None, "#C84228", "network", "Updated Friday", 4.0, 1,
             "Comprehensive hands-on study of enterprise routing, VLAN segmentation, firewall policies, IDS/IPS security architecture, and VPN tunneling.",
             "Mon & Wed · 1:00 PM – 3:15 PM · Room 804 & NetLab",
         ),
         (
             "cs-21", "CS 21 · Sec D01 (20921)", "Computer Science 21 — Assembly & Architecture", "Fall 2026",
-            "Prof. Arthur Lindqvist", prof_id, "#0D9488", "assembly", "Updated Today, 7:10 PM", 4.0, 1,
+            "Prof. Arthur Lindqvist", prof_id, "#0D8A8A", "assembly", "Updated Today, 7:10 PM", 4.0, 1,
             "Machine organization, x86-64 and ARM assembly language, memory hierarchy, stack frames, bitwise optimization, and CPU pipelining.",
             "Tue & Thu · 11:20 AM – 12:35 PM · Room 1011",
         ),
         (
             "cnt-55", "CNT 55 · Sec A01 (21367)", "Windows Server & Cloud Infrastructure (CNT 55)", "Fall 2026",
-            "Prof. Garrett Hayes", None, "#7C3AED", "server", "Updated Nov 30, 2026", 3.0, 1,
+            "Prof. Garrett Hayes", None, "#EA7E1B", "server", "Updated Nov 30, 2026", 3.0, 1,
             "Active Directory Domain Services, Hyper-V virtualization, Routing and Remote Access, Group Policy automation, and Azure hybrid identity.",
             "Online Asynchronous · Weekly Labs due Sunday 11:59 PM",
         ),
         (
             "math-2", "MATH 2 · Sec 001 (20251)", "Calculus II — Series & Integration", "Fall 2026",
-            "Prof. Claire Moreau", None, "#0284C7", "calculus", "Updated Yesterday", 5.0, 1,
+            "Prof. Claire Moreau", None, "#1B2840", "calculus", "Updated Yesterday", 5.0, 1,
             "Techniques of integration, polar & parametric equations, infinite sequences and Taylor series, and introductory differential equations.",
             "Mon, Wed, Fri · 9:30 AM – 11:05 AM · Science Bldg 202",
         ),
         (
             "ds-30", "CS 30 · Sec B02 (21840)", "Data Structures & Algorithms", "Fall 2026",
-            "Prof. Arthur Lindqvist", prof_id, "#6366F1", "flowchart", "Updated Today, 4:00 PM", 4.0, 1,
+            "Prof. Arthur Lindqvist", prof_id, "#D96B27", "flowchart", "Updated Today, 4:00 PM", 4.0, 1,
             "Balanced search trees, hash tables, priority queues, graph traversal, shortest paths, dynamic programming, and asymptotic analysis.",
             "Mon & Wed · 11:00 AM – 12:45 PM · Room 1015",
         ),
         (
             "bio-10", "BIO 10 · Sec C01 (22115)", "Cell Biology & Genomics", "Fall 2026",
-            "Dr. Elena Morales", None, "#059669", "literature", "Updated 2 days ago", 4.0, 1,
+            "Dr. Elena Morales", None, "#1D8358", "literature", "Updated 2 days ago", 4.0, 1,
             "Eukaryotic cell architecture, gene expression regulation, CRISPR editing principles, and introductory genomic sequence analysis.",
             "Tue & Thu · 2:00 PM – 4:15 PM · BioLab 304",
         ),
         (
             "cs-1", "CS 1 · Sec E01 (20216)", "Computer Science 1 — Computing Foundations", "Fall 2025",
-            "Prof. Elena Rostova", None, "#9333EA", "flowchart", "Completed Dec 2025", 4.0, 1,
+            "Prof. Elena Rostova", None, "#8B2FC9", "flowchart", "Completed Dec 2025", 4.0, 1,
             "Structured programming in C++ and Python, algorithm design, recursion, debugging methodologies, and software testing fundamentals.",
             "Completed Term · Archived Reference Access",
         ),
         (
             "eng-121", "ENG 121A · Sec D01 (30296)", "Academic Writing & Communication", "Spring 2026",
-            "Prof. Hannah Alvarez", None, "#D97706", "literature", "Updated May 28, 2026", 3.0, 1,
+            "Prof. Hannah Alvarez", None, "#D48806", "literature", "Updated May 28, 2026", 3.0, 1,
             "Critical reading, rhetorical analysis, technical argumentation, research synthesis, and peer workshopping for STEM majors.",
             "Completed Term · Portfolio Reference",
         ),
         (
             "scholars", "Scholars Hub · Campus", "Campus Scholars Village", "Ongoing",
-            "Dr. Naomi Osei", None, "#E11D48", "community", "Updated 2 days ago", 0.0, 0,
+            "Dr. Naomi Osei", None, "#B93224", "community", "Updated 2 days ago", 0.0, 0,
             "Mentorship, academic workshops, peer tutoring, transfer counseling, and campus cultural events for our student community.",
             "Student Success Center · Open Mon–Fri 9:00 AM – 5:00 PM",
         ),
