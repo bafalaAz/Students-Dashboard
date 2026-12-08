@@ -148,6 +148,40 @@
   --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.62);
 }
 
+/* Per-Accent Dark Mode Tints so all 5 palettes stay distinct in Dark Mode */
+[data-theme="dark"][data-accent="teal"] {
+  --accent: #14b8a6;
+  --accent-hover: #0d9488;
+  --accent-soft: rgba(20, 184, 166, 0.16);
+  --accent-soft-hover: rgba(20, 184, 166, 0.24);
+  --accent-border: rgba(94, 234, 212, 0.35);
+  --accent-text: #5eead4;
+}
+[data-theme="dark"][data-accent="indigo"] {
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+  --accent-soft: rgba(99, 102, 241, 0.18);
+  --accent-soft-hover: rgba(99, 102, 241, 0.26);
+  --accent-border: rgba(129, 140, 248, 0.38);
+  --accent-text: #a5b4fc;
+}
+[data-theme="dark"][data-accent="plum"] {
+  --accent: #a855f7;
+  --accent-hover: #9333ea;
+  --accent-soft: rgba(168, 85, 247, 0.18);
+  --accent-soft-hover: rgba(168, 85, 247, 0.26);
+  --accent-border: rgba(216, 180, 254, 0.35);
+  --accent-text: #d8b4fe;
+}
+[data-theme="dark"][data-accent="ocean"] {
+  --accent: #38bdf8;
+  --accent-hover: #0ea5e9;
+  --accent-soft: rgba(56, 189, 248, 0.16);
+  --accent-soft-hover: rgba(56, 189, 248, 0.24);
+  --accent-border: rgba(125, 211, 252, 0.35);
+  --accent-text: #7dd3fc;
+}
+
 /* High-Contrast Accessibility Mode */
 [data-contrast="high"] {
   --border-subtle: #1e293b;

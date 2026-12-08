@@ -96,6 +96,24 @@ function showToast(message) {
   setTimeout(() => el.remove(), 3300);
 }
 
+async function handleApiError(err) {
+  if (err && err.status === 401) {
+    try {
+      const info = await api.getSession();
+      if (!info.authenticated) {
+        enterAuthScreen(info);
+        showToast("Your session expired or was signed out — please sign in again.");
+        return;
+      }
+      enterAuthenticatedState(info.state);
+      return;
+    } catch {
+      // Fallback
+    }
+  }
+  showToast(`Error: ${err?.message || "Something went wrong"}`);
+}
+
 function enterAuthenticatedState(nextState, resetView = false) {
   state = nextState;
   authInfo = null;
@@ -966,7 +984,7 @@ document.addEventListener("click", async (e) => {
       }
     }
   } catch (err) {
-    showToast(`Error: ${err.message}`);
+    await handleApiError(err);
   }
 });
 
@@ -1234,7 +1252,7 @@ document.addEventListener("submit", async (e) => {
       showToast("Profile updated");
     }
   } catch (err) {
-    showToast(`Error: ${err.message}`);
+    await handleApiError(err);
   }
 });
 

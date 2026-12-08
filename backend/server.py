@@ -500,10 +500,11 @@ class LuminaHandler(BaseHTTPRequestHandler):
         raw = self.headers.get("Cookie", "")
         if not raw:
             return None
-        cookie = SimpleCookie()
-        cookie.load(raw)
-        m = cookie.get(SESSION_COOKIE)
-        return m.value if m else None
+        for part in raw.split(";"):
+            k, sep, v = part.strip().partition("=")
+            if sep and k.strip() == SESSION_COOKIE:
+                return v.strip().strip('"')
+        return None
 
     def _send_json(self, data: Any, status: int = HTTPStatus.OK, set_cookie: str | None = None) -> None:
         payload = json.dumps(data).encode("utf-8")
